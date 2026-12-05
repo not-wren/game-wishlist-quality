@@ -1,14 +1,77 @@
 body{
-  background: #f9f9f9;
   font-size: 16px;
   font-family: sans-serif;
 /*  padding: 5em 0;*/
   display: flex;
+  background-image: url('https://i.imgur.com/rNnQNra.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+
 }
+
 h2{
   text-align: center;
   right: 90px;
 }
+pre{
+  font-family: "Kranky";
+  font-size: 70px;
+  text-align: left;
+}
+
+#had{
+  font-family: "Cinzel Decorative", serif;
+  font-size: 33px;
+}
+
+#wint{
+  font-family: "Jim Nightshade", cursive;
+  font-size: 33px;
+}
+
+#hk{
+  font-family: "Goudy Bookletter 1911";
+  font-size: 33px;
+}
+#hso{
+  font-family: "Tomorrow";
+  font-size: 33px;
+}
+
+.goudy-bookletter-1911-regular {
+  font-family: "Goudy Bookletter 1911", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.jim-nightshade-regular {
+  font-family: "Jim Nightshade", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.kranky-regular {
+  font-family: "Kranky", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.cinzel-decorative-regular {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.tomorrow-regular {
+  font-family: "Tomorrow", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.tomorrow-bold {
+  font-family: "Tomorrow", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
 .flex-container{
   display: flex;
   flex-wrap: wrap;
