@@ -128,6 +128,20 @@ a{
   -moz-transition: all 0.4s ease-in-out 0s;
   transition: all 0.4s ease-in-out 0s;
 }
+.content .snow {
+  background: rgb(254, 253, 253);
+  position: absolute;
+  height: 99%;
+  width: 100%;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  opacity: 0;
+  -webkit-transition: all 0.4s ease-in-out 0s;
+  -moz-transition: all 0.4s ease-in-out 0s;
+  transition: all 0.4s ease-in-out 0s;
+}
 
 .content:hover .content-overlay{
   opacity: 80%;
@@ -176,3 +190,7 @@ a{
 .fadeIn-bottom{
   top: 80%;
 }
+
+#div1 {
+  border-radius: 15px; 
+} 
