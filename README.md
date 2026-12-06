@@ -16,4 +16,5 @@ I used a lot of what I learned from previous websites here, like the a tag, usin
 I didn't really struggle with anything, but I did learn how to round image corners and move images acress the website using pixel units instead of something like center or right align.
 
 
+NOTE: You may have to shrink your browser in order for the website's images to be in the proper position.
 
