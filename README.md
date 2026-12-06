@@ -1,13 +1,19 @@
-### Game Wishlist Website
+## Game Wishlist Website
 
 
-Purpose: to make a website with some indie games on my wishlist!
+Overview: to make a website with some indie games on my wishlist!
 
-## Experience
+### Purpose
+I decided to make this because Christmas is coming up, so what better way to show what games I would like than by making a website?
+Getting gifts is fun, but it's about time to start thinking the people reciving the gift wishlist.
+
+### Experience
 
 
 I used a lot of what I learned from previous websites here, like the a tag, using gifs, and customizing text using Google Fonts!
 
 
 I didn't really struggle with anything, but I did learn how to round image corners and move images acress the website using pixel units instead of something like center or right align.
+
+
 
