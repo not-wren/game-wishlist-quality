@@ -18,3 +18,6 @@ I didn't really struggle with anything, but I did learn how to round image corne
 
 NOTE: You may have to shrink your browser in order for the website's images to be in the proper position.
 
+<img width="1652" height="626" alt="image" src="https://github.com/user-attachments/assets/4a0fc228-1d2a-4b5f-96e4-b6f79bb83e0a" />
+
+
